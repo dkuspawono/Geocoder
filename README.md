@@ -493,3 +493,5 @@ You're done.
 ## License
 
 Geocoder is released under the MIT License. See the bundled LICENSE file for details.
+
+
